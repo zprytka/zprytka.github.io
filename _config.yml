@@ -16,7 +16,7 @@ timezone: Asia/Shanghai
 
 title: zprytka # the main title
 
-tagline: Persistent # it will display as the subtitle
+tagline: Netrunner # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   CTFs, writeups e investigación.
