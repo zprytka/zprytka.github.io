@@ -4,6 +4,7 @@ title: "HTB - Resolute"
 date: 2025-09-01
 categories: [HackTheBox, ActiveDirectory]
 tags: [htb, writeup, ActiveDirectory]
+description: "Password exposed in LDAP user description leads to foothold; DnsAdmins membership abused to load a malicious DLL and escalate to SYSTEM."
 ---
 
 # Enumeración

@@ -4,6 +4,7 @@ title: "HTB - Enigma"
 date: 2026-11-17
 categories: [HackTheBox, Linux]
 tags: [htb, writeup, linux, nfs, rce, openstamanager, cve-2025-69212, olivetin, cve-2026-27626, privesc]
+description: "NFS exposes onboarding credentials; a webmail chain pivots to OpenSTAManager RCE (CVE-2025-69212); OliveTin password-type injection escalates to root."
 ---
 
 # Enumeration

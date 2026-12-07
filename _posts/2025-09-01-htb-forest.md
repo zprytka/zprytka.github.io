@@ -4,6 +4,7 @@ title: "HTB - Forest"
 date: 2025-09-01
 categories: [HackTheBox, ActiveDirectory]
 tags: [htb, writeup, ActiveDirectory]
+description: "ASREPRoasting against an exposed Active Directory DC, leading to DCSync and full domain compromise via WriteDACL abuse."
 ---
 
 # Enumeración

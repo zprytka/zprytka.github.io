@@ -4,6 +4,7 @@ title: "HTB - ServMon"
 date: 2026-11-27
 categories: [HackTheBox, Windows]
 tags: [htb, writeup, windows, ftp, nvms, cve-2019-20085, directory-traversal, nsclient, privesc, ssh-tunneling]
+description: "NVMS-1000 directory traversal (CVE-2019-20085) leaks a password list; SSH pivot exposes NSClient++ internals for a SYSTEM shell via script injection."
 ---
 
 # Enumeration

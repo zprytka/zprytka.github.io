@@ -4,6 +4,7 @@ title: "HTB - Netmon"
 date: 2026-11-19
 categories: [HackTheBox, Windows]
 tags: [htb, writeup, windows, ftp, prtg, cve-2018-9276, rce, default-credentials]
+description: "Anonymous FTP exposes a PRTG config backup with credentials; year-incremented password reuse unlocks CVE-2018-9276 notification injection for SYSTEM shell."
 ---
 
 # Enumeration

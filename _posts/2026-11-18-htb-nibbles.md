@@ -4,6 +4,7 @@ title: "HTB - Nibbles"
 date: 2026-11-18
 categories: [HackTheBox, Linux]
 tags: [htb, writeup, linux, nibbleblog, file-upload, cve-2015-6967, sudo, privesc]
+description: "Unauthenticated config.xml exposes admin credentials; Nibbleblog 4.0.3 arbitrary file upload achieves RCE; writable sudo script leads to root."
 ---
 
 # Enumeration

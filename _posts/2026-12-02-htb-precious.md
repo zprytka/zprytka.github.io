@@ -4,6 +4,7 @@ title: "HTB - Precious"
 date: 2026-12-02
 categories: [HackTheBox, Linux]
 tags: [htb, writeup, linux, ruby, pdfkit, cve-2022-25765, command-injection, yaml-deserialization, privesc]
+description: "PDFKit 0.8.6 command injection (CVE-2022-25765) gives initial access; Bundler config leaks SSH credentials; unsafe YAML.load in a sudo script leads to root."
 ---
 
 # Enumeration

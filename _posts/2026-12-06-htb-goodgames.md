@@ -4,6 +4,7 @@ title: "HTB - GoodGames"
 date: 2026-12-06
 categories: [HackTheBox, Linux]
 tags: [htb, writeup, linux, sqli, ssti, flask, docker, container-escape, privesc]
+description: "UNION SQLi dumps admin credentials; Jinja2 SSTI on an internal Flask app gives root inside a container; shared mount abused to drop a SUID binary on the host."
 ---
 
 # Enumeration
